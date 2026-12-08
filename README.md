@@ -26,6 +26,10 @@ A Final Project based off the 2D Game Example.. except you're a chud
 - New NPC dialogue: "You have ninety seconds to live."
 - New Game Over text; instead of "Try Harder!", it's "Womp womp"
 
+  ## Biggest Challenge ##
+  - Figuring out how to get the build to a manageable size and opening it in Unity without issues. g
+  - Getting the Unity project to copy and share between teammates without breaking.
+
   ## Future Plans ##
     - None. Chuds don't get sequels. 
 
