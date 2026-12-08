@@ -1,13 +1,13 @@
 # Chud_Game
 A Final Project based off the 2D Game Example.. except you're a chud
 
-- Luke M: Major Mod Shield 
+- Luke M: Major Mod Shield:
     - Task  Video: 
 
-- Jackson B: Minor Mod: UI Change
+- Jackson B: Minor Mod: UI Change, Cringe Meter: 
     - Task video:
 
-- Kathryn P: Minor Mod: UI Change, Critical Cringe Levels
+- Kathryn P: Minor Mod: UI Change, Critical Cringe Levels: 
     - Task Video:
 
 ## Modifications ##
