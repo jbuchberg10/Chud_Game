@@ -1,21 +1,23 @@
 # Chud_Game
 A Final Project based off the 2D Game Example.. except you're a chud
 
-- Luke M: Major Mod Shield:
-    - Task  Video: 
+- Luke M: Major Mod Shield
 
-- Jackson B: Minor Mod: UI Change, Cringe Meter: 
-    - Task video:
+- Jackson B: Minor Mod: UI Change, Cringe Meter
 
-- Kathryn P: Minor Mod: UI Change, Critical Cringe Levels: 
-    - Task Video:
+- Kathryn P: Minor Mod: UI Change, Critical Cringe Levels
+
+## Video Playthrough link ##
+- 
 
 ## Modifications ##
   - Major Mod
       -
 
   - Minor Mod
-      - 
+      - Cringe Meter, it increases as time goes on and insta-kills you when you hit 100%. "Died from cringe".
+      - Cringe Meter, Critical Cringe Warning: Flashes when your cringe levels are near 100.
+
 ## Additional Changes ##
 - Full visual overhaul: the player is a soyjak with 4-directional sprites, the NPC is a Chad,
   health packs are the Pigeon Doctor, enemies are Job Applications, hazards are Green Flags.
