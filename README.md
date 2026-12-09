@@ -12,7 +12,8 @@ A Final Project based off the 2D Game Example.. except you're a chud
 
 ## Modifications ##
   - Major Mod
-      -
+      - A shield that spawns to block green flags. It has a rare spawn rate.
+      - The best shield against green flags is League of Legends 
 
   - Minor Mod
       - Cringe Meter, it increases as time goes on and insta-kills you when you hit 100%. "Died from cringe".
